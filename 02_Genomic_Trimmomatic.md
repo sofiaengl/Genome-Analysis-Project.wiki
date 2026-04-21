@@ -1,10 +1,52 @@
-DNA trimming by removing adapters and poor quality bases using Trimmomatic.
+## 02_Trimmomatic
+The aim of this step is to improve the quality of the raw Illumina sequencing reads by removing adapter sequences, low-quality bases and discarding reads that are very short. This step will ensure higher reliability for downstream analyses. The software used in this step is Trimmomatic/0.39-Java-17, run on UPPMAX (Pelle). 
 
-### Methods
-...
+## Methods
+The input data is raw paired-end Illumina reads from *Enterococcus faecium*:
 
-### Results
-...
+Illumina_1=/proj/uppmax2026-1-61/Genome_Analysis/1_Zhang_2017/genomics_data/Illumina/E745-1.L500_SZAXPI015146-56_1_clean.fq.gz <br>
+Illumina_2=/proj/uppmax2026-1-61/Genome_Analysis/1_Zhang_2017/genomics_data/Illumina/E745-1.L500_SZAXPI015146-56_2_clean.fq.gz <br>
 
-### Discussion
-...
+Illumina_1 = Forward Reads <br>
+Illumina_2 = Reverse Reads 
+
+Command used: <br>
+
+trimmomatic PE -threads 2 -phred33 \
+$Illumina_1 $Illumina_2 \
+$output/E745-1.output_forward_paired.fastq.gz \
+$output/E745-1.output_forward_unpaired.fastq.gz \
+$output/E745-1.output_reverse_paired.fastq.gz \
+$output/E745-1.output_reverse_unpaired.fastq.gz \
+ILLUMINACLIP:/sw/bioinfo/trimmomatic/0.39/snowy/adapters/TruSeq3-PE.fa:2:30:7 \
+LEADING:3 \
+TRAILING:3 \
+SLIDINGWINDOW:4:15 \
+MINLEN:36 > $output/trimmomatic.log 2>&1
+
+- ILLUMINACLIP:2:30:7 -> Removes Illumina adapter sequences (2 = seed mismatches allowed, 30 = palindrome clip threshold, 7 = simple clip threshold) <br>
+- LEADING:3 -> Removes bases from the start of a read if quality is below 3
+- TRAILING:3 -> Removes bases from the end of a read if quality is below 3
+- SLIDINGWINDOW:4:15 -> Cuts the read when the average quality within a 4-base window drops below 15
+- MINLEN:36 -> Discards reads shorter than 36 bp after trimming
+
+Output files: <br>
+E745-1.output_forward_paired.fastq.gz <br>
+E745-1.output_reverse_paired.fastq.gz <br>
+E745-1.output_forward_unpaired.fastq.gz <br>
+E745-1.output_reverse_unpaired.fastq.gz <br>
+trimmomatic.log <br>
+
+## Results
+Input Read Pairs: 1666667 <br>
+Both Surviving: 1666347 (99.98%) <br>
+Forward Only Surviving: 320 (0.02%) <br>
+Reverse Only Surviving: 0 (0.00%) <br>
+Dropped: 0 (0.00%)
+
+The majority of reads were retained after trimming, indicating that the raw sequencing data already had high overall quality.
+
+Quality control of raw and trimmed reads was evaluated using FastQC before and after trimming (see 01_FastQC and 03_Genomics_FastQC_Trimmed on wiki).
+
+## Discussion
+Trimming improves the reliability of downstream analyses by removing low-quality bases which can introduce errors in assembly, removing asapters which can interede with alignment and removing very short reads which are often non informative. Most paired reads were retained thus making the data suitable for downstream genome assembly.
