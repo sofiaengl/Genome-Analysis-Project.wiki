@@ -1,5 +1,8 @@
 ## 01_Genomics_FastQC
-The aim of this step is to evaluate the quality of the raw genomic sequencing reads before further preprocessing and analyses. The software used in this step is FastQC/0.12.1-Java-17 run on UPPMAX. The input data is raw Illumina sequencing reads from *Enterococcus faecium*: <br>
+The aim of this step is to evaluate the quality of the raw genomic sequencing reads before further preprocessing and analyses. The software used in this step is FastQC/0.12.1-Java-17 run on UPPMAX. 
+
+## Methods
+The input data is raw paired-end Illumina sequencing reads from *Enterococcus faecium*: <br>
 
 Illumina_1=/proj/uppmax2026-1-61/Genome_Analysis/1_Zhang_2017/genomics_data/Illumina/E745-1.L500_SZAXPI015146-56_1_clean.fq.gz <br>
 Illumina_2=/proj/uppmax2026-1-61/Genome_Analysis/1_Zhang_2017/genomics_data/Illumina/E745-1.L500_SZAXPI015146-56_2_clean.fq.gz <br>
@@ -7,7 +10,6 @@ Illumina_2=/proj/uppmax2026-1-61/Genome_Analysis/1_Zhang_2017/genomics_data/Illu
 Illumina_1 = Forward Reads <br>
 Illumina_2 = Reverse Reads
 
-## Methods
 Command used: <br>
 fastqc $Illumina_1 $Illumina_2 -o $output <br>
 - -o: save the output files in my output directory
