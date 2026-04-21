@@ -47,27 +47,27 @@ Zhang et al. published a paper in 2017 identifying which genes that allow Entero
 | 6 | Assembly Evaluation | QUAST | FASTA | .fasta | .html | < 15 min | Evaluate contigs and statistics |
 | 7 | Assembly Completeness | BUSCO | FASTA | .fasta | .txt | ??? | Check conserved genes |
 | 8 | Genome Comparison | MUMmerplot | FASTA | .fasta | .png | < 5 min | Compare to reference genome |
-| x | Genome Comparison Visualization | ACT | Genomics | BLAST | visual | Variable  | Compare genomes |
-| 9 | Genome Annotation (structural and functional) | Prokka | Bacteria | .fasta | .gff | < 5 min | Predict what gene encodes for |
-| 10 | Functional Annotation | eggNOGmapper | All | .fasta / .faa | annotations | ~ 13 h | Assign gene functions |
+| 9 | Genome Comparison Visualization | ACT | Genomics | BLAST | visual | Variable  | Compare genomes |
+| 10 | Genome Annotation (structural and functional) | Prokka | Bacteria | .fasta | .gff | < 5 min | Predict what gene encodes for |
+| 11 | Functional Annotation | eggNOGmapper | All | .fasta / .faa | annotations | ~ 13 h | Assign gene functions |
 
 #### Measure expression - RNA-SEQ
 | Step  | Analysis | Software | Type | Input | Output | Running time | Description |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 | Reads Quality Control (QC) | FastQC | Transcriptomic Illumina | .fastq.gz | .html | ~ 10 min | Check raw short reads quality |
-| 12 | Reads Preprocessing  | Trimmoatic | Transcriptomic Illumina | .fastq.gz | fastq.gz | ~ 50 min | Remove adapters and low quality bases |
-| 13 | Reads QC (after trimming) | FastQC | Transcriptomic Illumina | .fastq.gz | .html | ~ 10 min | Verify improvement |
-| 14 | RNA Mapping | BWA | RNA-seq | .fastq + .fasta | .sam | ~ 30 min | Map RNA reads to genome |
-| 15 | BAM processing | SAMtools | RNA-seq | .sam | .bam | ~ 10 min | Sort and index alignments |
-| 16 | Read counting | HTSeq | RNA-seq | .bam + .gff | .txt | ~ 2 - 7 h | Cound reads per gene |
-| 17 | Differential Expression (DE) | DESeq | RNA-seq | count table | results table | Variable  | Identify DE genes |
+| 12 | Reads Quality Control (QC) | FastQC | Transcriptomic Illumina | .fastq.gz | .html | ~ 10 min | Check raw short reads quality |
+| 13 | Reads Preprocessing  | Trimmoatic | Transcriptomic Illumina | .fastq.gz | fastq.gz | ~ 50 min | Remove adapters and low quality bases |
+| 14 | Reads QC (after trimming) | FastQC | Transcriptomic Illumina | .fastq.gz | .html | ~ 10 min | Verify improvement |
+| 15 | RNA Mapping | BWA | RNA-seq | .fastq + .fasta | .sam | ~ 30 min | Map RNA reads to genome |
+| 16 | BAM processing | SAMtools | RNA-seq | .sam | .bam | ~ 10 min | Sort and index alignments |
+| 17 | Read counting | HTSeq | RNA-seq | .bam + .gff | .txt | ~ 2 - 7 h | Cound reads per gene |
+| 18 | Differential Expression (DE) | DESeq | RNA-seq | count table | results table | Variable  | Identify DE genes |
 
 #### Interpretation and Visualisation
 | Step  | Analysis | Software | Type | Input | Output | Running time | Description |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 18 | Homology search | BLAST | DNA | sequences | alignments | < 1 min  | Compare genes |
-| 19 | Visualization | IGV | Genomics | .bam / .gff | visual | Variable  | Inspect mapping and genes |
-| 20 | Genome Comparison Visualization | ACT | Genomics | BLAST | visual | Variable  | Compare genomes |
+| 19 | Homology search | BLAST | DNA | sequences | alignments | < 1 min  | Compare genes |
+| 20 | Visualization | IGV | Genomics | .bam / .gff | visual | Variable  | Inspect mapping and genes |
+| 21 | Genome Comparison Visualization | ACT | Genomics | BLAST | visual | Variable  | Compare genomes |
 
 ## Timeplan
 #### Week. 15
