@@ -47,6 +47,7 @@ Zhang et al. published a paper in 2017 identifying which genes that allow Entero
 | 6 | Assembly Evaluation | QUAST | FASTA | .fasta | .html | < 15 min | Evaluate contigs and statistics |
 | 7 | Assembly Completeness | BUSCO | FASTA | .fasta | .txt | ??? | Check conserved genes |
 | 8 | Genome Comparison | MUMmerplot | FASTA | .fasta | .png | < 5 min | Compare to reference genome |
+| x | Genome Comparison Visualization | ACT | Genomics | BLAST | visual | Variable  | Compare genomes |
 | 9 | Genome Annotation (structural and functional) | Prokka | Bacteria | .fasta | .gff | < 5 min | Predict what gene encodes for |
 | 10 | Functional Annotation | eggNOGmapper | All | .fasta / .faa | annotations | ~ 13 h | Assign gene functions |
 
