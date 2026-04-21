@@ -1,4 +1,4 @@
-## 02_Trimmomatic
+## 02_Genomic_Trimmomatic
 The aim of this step is to improve the quality of the raw Illumina sequencing reads by removing adapter sequences, low-quality bases and discarding reads that are very short. This step will ensure higher reliability for downstream analyses. The software used in this step is Trimmomatic/0.39-Java-17, run on UPPMAX (Pelle). 
 
 ## Methods
