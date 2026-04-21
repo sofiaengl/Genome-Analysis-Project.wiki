@@ -1,0 +1,1 @@
+DNA trimming by removing adapters and poor quality bases using Trimmomatic.
