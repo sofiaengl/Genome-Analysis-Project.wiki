@@ -1,5 +1,5 @@
 ## 04_SPAdes_Assembly
-The aim of this step is to assemble the genome using short reads. The software used in this step is 
+The aim of this step is to assemble the genome using short reads. The software used in this step is SPAdes/4.2.0-GCC-13.3.0 run on UPPMAX (Pelle).
 
 ## Methods
 The input data is the trimmed Illumina sequencing reads as well as Nanopore sequencing reads from *Enterococcus faecium*:
