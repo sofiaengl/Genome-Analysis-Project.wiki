@@ -11,7 +11,7 @@ Reverse reads (Illumina_2): E745-1.output_reverse_paired.fastq.gz
 
 Command used: <br>
 fastqc $Illumina_1 $Illumina_2 -o $output
-- -o: specifies output directory
+- -o -> specifies output directory
 
 Output files: <br>
 E745-1.output_forward_paired_fastqc.html <br>
