@@ -6,8 +6,8 @@ The software used was Trimmomatic/0.39-Java-17, run on UPPMAX (Pelle cluster).
 ## Methods
 The input data is raw paired-end Illumina reads from *Enterococcus faecium* E745:
 
-Forward Reads: /proj/uppmax2026-1-61/Genome_Analysis/1_Zhang_2017/genomics_data/Illumina/E745-1.L500_SZAXPI015146-56_1_clean.fq.gz <br>
-Reverse Reads: /proj/uppmax2026-1-61/Genome_Analysis/1_Zhang_2017/genomics_data/Illumina/E745-1.L500_SZAXPI015146-56_2_clean.fq.gz <br>
+Forward Reads (Illumina_1): /proj/uppmax2026-1-61/Genome_Analysis/1_Zhang_2017/genomics_data/Illumina/E745-1.L500_SZAXPI015146-56_1_clean.fq.gz <br>
+Reverse Reads (Illumina_2): /proj/uppmax2026-1-61/Genome_Analysis/1_Zhang_2017/genomics_data/Illumina/E745-1.L500_SZAXPI015146-56_2_clean.fq.gz <br>
 
 Command used: <br>
 
