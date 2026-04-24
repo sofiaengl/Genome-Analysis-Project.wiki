@@ -33,7 +33,7 @@ scaffolds.fasta <br>
 scaffolds.paths <br>
 spades.log <br>
 
-Additional output direcotries:
+Additional output direcotries: <br>
 corrected (directory) <br>
 K21 (directory) <br>
 K33 (directory) <br>
