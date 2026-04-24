@@ -6,8 +6,8 @@ The software used was FastQC/0.12.1-Java-17 run on UPPMAX (Pelle cluster).
 ### Methods
 The input data is trimmed paired-end Illumina sequencing reads from *Enterococcus faecium* E745 (files from 02_Genomic_Trimmomatic in wiki):
 
-Forward reads: E745-1.output_forward_paired.fastq.gz
-Reverse reads: E745-1.output_reverse_paired.fastq.gz
+Forward reads (Illumina_1): E745-1.output_forward_paired.fastq.gz
+Reverse reads (Illumina_2): E745-1.output_reverse_paired.fastq.gz
 
 Command used: <br>
 fastqc $Illumina_1 $Illumina_2 -o $output
