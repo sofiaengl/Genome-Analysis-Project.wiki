@@ -1,7 +1,7 @@
 ## 03_Genomics_FastQC_Trimmed
 The aim of this step is to evaluate the quality of the Illumina sequencing reads after trimming. See 01_Genomics_FastQC in wiki for the quality before trimming and 02_Genomic_Trimmomatic in wiki for more about the trimming.
 
-The software used in this step is FastQC/0.12.1-Java-17 run on UPPMAX (Pelle cluster).
+The software used was FastQC/0.12.1-Java-17 run on UPPMAX (Pelle cluster).
 
 ### Methods
 The input data is trimmed paired-end Illumina sequencing reads from *Enterococcus faecium* E745 (files from 02_Genomic_Trimmomatic in wiki):
