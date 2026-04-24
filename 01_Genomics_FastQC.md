@@ -37,7 +37,7 @@ E745-1.L500_SZAXPI015146-56_2_clean_fastqc.zip <br>
 
 - The average Phred score is Q38, indicates very good quality reads.
 
-#### Per Base GC Content: <br>
+#### Per Sequence GC Content: <br>
 <img width="800" height="600" alt="per_sequence_gc_content" src="https://github.com/user-attachments/assets/ce27bff9-b0a8-4a98-bb48-b0ffa6aa536e" />
 
 - GC distribution looks normal and consistent with the expectation for the species.
@@ -71,7 +71,7 @@ E745-1.L500_SZAXPI015146-56_2_clean_fastqc.zip <br>
 
 - The average Phred score is Q38, indicates very good quality reads.
 
-#### Per Base GC Content: <br>
+#### Per Sequence GC Content: <br>
 <img width="800" height="600" alt="per_sequence_gc_content" src="https://github.com/user-attachments/assets/7681b501-1f78-4e84-9125-6f282a6f37f3" />
 
 - GC distribution looks normal and consistent with the expectation for the species.
