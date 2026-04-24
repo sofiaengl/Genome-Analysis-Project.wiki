@@ -1,5 +1,5 @@
 ## 04_SPAdes_Assembly
-The aim of this step is to assemble the *Enterococcus faecium* genome using short reads. 
+The aim of this step is to assemble the *Enterococcus faecium* genome using short-reads sequencing data. 
 
 The software used was SPAdes/4.2.0-GCC-13.3.0 run on UPPMAX (Pelle cluster).
 
@@ -24,19 +24,21 @@ assembly_graph_with_scaffolds.gfa <br>
 before_rr.fasta <br>
 contigs.fasta <br>
 contigs.paths <br>
-corrected (directory) <br>
 dataset.info <br>
-K21 (directory) <br>
-K33 (directory) <br>
-K55 (directory) <br>
 misc <br>
 params.txt <br>
-pipeline_state (directory) <br>
 run_spades.sh <br>
 run_spades.yaml <br>
 scaffolds.fasta <br>
 scaffolds.paths <br>
 spades.log <br>
+
+Additional output direcotries:
+corrected (directory) <br>
+K21 (directory) <br>
+K33 (directory) <br>
+K55 (directory) <br>
+pipeline_state (directory) <br>
 tmp (directory) <br>
 
 ## Results
