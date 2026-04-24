@@ -11,7 +11,7 @@ Reverse Reads (Illumina_2): /proj/uppmax2026-1-61/Genome_Analysis/1_Zhang_2017/g
 
 Command used: <br>
 fastqc $Illumina_1 $Illumina_2 -o $output <br>
-- -o: specifies output directory
+- -o -> specifies output directory
 
 Output files: <br>
 E745-1.L500_SZAXPI015146-56_1_clean_fastqc.html <br>
