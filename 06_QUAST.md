@@ -1,26 +1,21 @@
 ## 06_QUAST
-The aim of this step is to evaluate the quality of the genome assemblies (see 04_ and 05_ in wiki). The software used in this step is QUAST/5.3.0-gfbf-2024a run on UPPMAX (Pelle).
+The aim of this step is to evaluate the quality of the genome assemblies (see 04_SPAdes_Assembly and 05_Canu_Assembly in wiki) using standard assembly metrics and comparison against a reference genome.
+
+The software used was QUAST/5.3.0-gfbf-2024a run on UPPMAX (Pelle cluster).
 
 ### Methods
-The input data is the contigs.fasta output files from the SPAdes and Canu genome assembly. That data is compared to a reference genome (NCBI RefSeq assembly GCF_009734005.1).
+The input data is the contigs.fasta output files from the SPAdes and Canu genome assembly (see 04_SPAdes_Assembly and 05_Canu_Assembly in wiki). That data is compared to a reference genome (NCBI RefSeq assembly GCF_009734005.1).
 
 Command used:
 quast.py $SPAdes -r $Reference -o $Output/SPAdes --gene-finding
 quast.py $canu -r $Reference -o $Output/canu --gene-finding
 
-- --gene-finding -> ...
-- -r -> ...
+- -r -> reference genome used for comparison
+- -o -> specifies output directory
+- --gene-finding -> predicts genes in the assembly and estimate gene completeness
 
-Output files: <br>
-#### Canu 
-aligned_stats (directory) <br>
-basic_stats (directory) <br>
-contigs_reports (directory) <br>
-genome_stats (directory) <br>
+Output files (Canu and SPAdes): <br>
 icarus.html <br>
-icarus_viewers (directory) <br>
-no_ref (directory) <br>
-predicted_genes (directory) <br>
 quast.log <br>
 report.html <br>
 report.pdf <br>
@@ -31,27 +26,35 @@ transposed_report.tex <br>
 transposed_report.tsv <br>
 transposed_report.txt <br>
 
-#### SPAdes
+Additional output directories: <br>
 aligned_stats (directory) <br>
 basic_stats (directory) <br>
 contigs_reports (directory) <br>
 genome_stats (directory) <br>
-icarus.html <br>
 icarus_viewers (directory) <br>
 no_ref (directory) <br>
 predicted_genes (directory) <br>
-quast.log <br>
-report.html <br>
-report.pdf <br>
-report.tex <br>
-report.tsv <br>
-report.txt <br>
-transposed_report.tex <br>
-transposed_report.tsv <br>
-transposed_report.txt <br>
 
 ### Results
-...
+#### Results SPAdes:
+<img width="401" height="442" alt="image" src="https://github.com/user-attachments/assets/d9775cd0-6698-409f-acad-bc2c4bb43868" />
+
+<img width="626" height="396" alt="image" src="https://github.com/user-attachments/assets/323186c5-d510-4a17-8d40-14156d60b80c" />
+
+- The SPAdes assembly contained multiple contigs which is expected from short-read assembly. The total genome size was close to the expected genome size for the species.
+
+#### Results Canu:
+<img width="558" height="442" alt="image" src="https://github.com/user-attachments/assets/a31045b3-48b3-4616-b9d7-e3fb1cec45d6" />
+
+<img width="725" height="397" alt="image" src="https://github.com/user-attachments/assets/cbfd95c6-9a78-4bc5-b914-b34f7d3e22a8" />
+
+- The Canu assembly produces fewer and larger contigs than SPAdes.
 
 ### Discussion
-...
+QUAST showed clear diffrences between the short-read SPAdes assembly and the long-read Canu assembly. 
+
+The SPAdes assembly was more fragmented, having a higher number of contigs and smaller contigs sizes. This is expected as Illumina short-reads often can not resolve repetitive regions, insertions, rRNA operons and plasmids.
+
+The Canu assembly was more continous with fewer contigs and larger asseembled sequences. Long reads can span over the repetitive regions and therefore improve genome continuity in a way that short-reads can not. Long-read assemblies improve structure but contain more base level sequencing errors compared to Illumina asspemblies.
+
+Overall I chose to continue working with the Canu assembled genome for the downstream analyses.
