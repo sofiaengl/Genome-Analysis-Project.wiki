@@ -1,18 +1,21 @@
 ## 04_SPAdes_Assembly
-The aim of this step is to assemble the genome using short reads. The software used in this step is SPAdes/4.2.0-GCC-13.3.0 run on UPPMAX (Pelle).
+The aim of this step is to assemble the *Enterococcus faecium* genome using short reads. 
+
+The software used was SPAdes/4.2.0-GCC-13.3.0 run on UPPMAX (Pelle cluster).
 
 ## Methods
-The input data is the trimmed Illumina sequencing reads as well as Nanopore sequencing reads from *Enterococcus faecium*:
+The input data is trimmed Illumina sequencing reads (from 02_Genomic_Trimmomatic in wiki) as well as Nanopore sequencing reads from *Enterococcus faecium* E745:
 
 Illumina paired reads (trimmed): <br>
-Illumina_1=/home/soen7850/Genome-Analysis-Project/Analyses/01_Preprocessing/02_Trimmoatic_Illumina_output/E745-1.output_forward_paired.fastq.gz <br>
-Illumina_2=/home/soen7850/Genome-Analysis-Project/Analyses/01_Preprocessing/02_Trimmoatic_Illumina_output/E745-1.output_reverse_paired.fastq.gz
+Forward Reads (Illumina_1): E745-1.output_forward_paired.fastq.gz <br>
+Reverse Reads (Illumina_2): E745-1.output_reverse_paired.fastq.gz
 
 Nanopore long reads: <br>
 Nanopore=/proj/uppmax2026-1-61/Genome_Analysis/1_Zhang_2017/genomics_data/Nanopore/E745_all.fasta.gz
 
 Command used: <br>
 spades.py -1 $Illumina_1 -2 $Illumina_2 --nanopore $Nanopore -o $Output
+- -o -> specifies output directory
 
 Output files: <br>
 assembly_graph_after_simplification.gfa <br>
@@ -37,8 +40,13 @@ spades.log <br>
 tmp (directory) <br>
 
 ## Results
-...
+The assembler ran succesfully.
+
+The assembler produced 45 contigs representing the draft genome sequence, indicating successful reconstruction of genomic regions from the Illumina reads. 
 
 ## Discussion
-...
+SPAdes successfully assembled the trimmed Illumina reads into a draft genome. Since only short read Illumina data were used it was expected that the assembly contained mulitple contigs instead of a full genome.
 
+Short reads often have issues resolving repetitive genomic regions, insertions, rRNA operons and plasmids which can all lead to a fragmented assembly. 
+
+Overall, the generated assembled genome is a strong basis for downstream analyses and will further be evaluated using QUAST for assembly quality assesment and BUSCO for completeness estimation (see 06_QUAST and 07_BUSCO in wiki)
