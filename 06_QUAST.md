@@ -6,7 +6,7 @@ The software used was QUAST/5.3.0-gfbf-2024a run on UPPMAX (Pelle cluster).
 ### Methods
 The input data is the contigs.fasta output files from the SPAdes and Canu genome assembly (see 04_SPAdes_Assembly and 05_Canu_Assembly in wiki). That data is compared to a reference genome (NCBI RefSeq assembly GCF_009734005.1).
 
-Command used:
+Command used: <br>
 quast.py $SPAdes -r $Reference -o $Output/SPAdes --gene-finding
 quast.py $canu -r $Reference -o $Output/canu --gene-finding
 
