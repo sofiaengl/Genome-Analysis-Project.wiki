@@ -67,7 +67,6 @@ Zhang et al. published a paper in 2017 identifying which genes that allow Entero
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 19 | Homology search | BLAST | DNA | sequences | alignments | < 1 min  | Compare genes |
 | 20 | Visualization | IGV | Genomics | .bam / .gff | visual | Variable  | Inspect mapping and genes |
-| 21 | Genome Comparison Visualization | ACT | Genomics | BLAST | visual | Variable  | Compare genomes |
 
 ## Timeplan
 #### Week. 15
