@@ -50,9 +50,57 @@ done
 - MINLEN:36 -> Discards reads shorter than 36 bp after trimming
 
 **Output files:**
+File ERR1797971 got the following output:
+<img width="356" height="479" alt="image" src="https://github.com/user-attachments/assets/7d52f369-bf2a-43ef-b15b-bd4b0d225e63" />
+-> Which lead me to remove all the files created for ERR1797971 and rerun trimmomatic on only that file.
+
+All the other files got the following output in the trimmomatic log file:
+<img width="512" height="62" alt="image" src="https://github.com/user-attachments/assets/868d1f42-5385-485c-a230-75f10b02ea2f" />
 
 ## Results
-...
+**Serum:** <br>
+ERR1797969
+- Input Read Pairs: 25937368 
+- Both Surviving: 13206103 (50.92%) 
+- Forward Only Surviving: 11615499 (44.78%) 
+- Reverse Only Surviving: 45013 (0.17%) 
+- Dropped: 1070753 (4.13%)
+
+ERR1797970
+- Input Read Pairs: 26634380 
+- Both Surviving: 14843614 (55.73%) 
+- Forward Only Surviving: 10530060 (39.54%) 
+- Reverse Only Surviving: 49898 (0.19%) 
+- Dropped: 1210808 (4.55%)
+
+ERR1797971
+- Input Read Pairs: 27609615 
+- Both Surviving: 14186338 (51.38%) 
+- Forward Only Surviving: 11830281 (42.85%) 
+- Reverse Only Surviving: 47162 (0.17%) 
+- Dropped: 1545834 (5.60%)
+
+**BH:** <br>
+ERR1797972
+- Input Read Pairs: 27078884 
+- Both Surviving: 13896690 (51.32%) 
+- Forward Only Surviving: 11776428 (43.49%) 
+- Reverse Only Surviving: 48559 (0.18%) 
+- Dropped: 1357207 (5.01%)
+
+ERR1797973
+- Input Read Pairs: 23953340 
+- Both Surviving: 13831750 (57.74%) 
+- Forward Only Surviving: 9150880 (38.20%) 
+- Reverse Only Surviving: 47394 (0.20%) 
+- Dropped: 923316 (3.85%)
+
+ERR1797974
+- Input Read Pairs: 23240177 
+- Both Surviving: 12544127 (53.98%) 
+- Forward Only Surviving: 9574381 (41.20%) 
+- Reverse Only Surviving: 41596 (0.18%) 
+- Dropped: 1080073 (4.65%)
 
 ## Discussion
 ...
