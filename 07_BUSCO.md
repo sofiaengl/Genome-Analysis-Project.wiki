@@ -14,6 +14,13 @@ busco -i $canu -m genome -l lactobacillales_odb10 --out_path $Output -o canu_lac
 - --out_path -> specify output directory
 - -o -> sets output folder name
 
+singularity exec /proj/uppmax2026-1-61/Genome_Analysis/busco.sif busco -i /home/soen7850/Genome-Analysis-Project/Analyses/02_Genome_Assembly_and_Anno
+tation/05_Genome_Assembly_Canu_output/efaecium_PacBio_Assembly.contigs.fasta -m genome -l lactobacillales_odb10 --out_path /home/soen7850/Genome-Analysis-Project/Analyses
+/02_Genome_Assembly_and_Annotation/07_Assembly_Completeness_BUSCO_output -o canu_lactobacillalesbusco -i /home/soen7850/Genome-Analysis-Project/Analyses/02_Genome_Assembl
+y_and_Annotation/05_Genome_Assembly_Canu_output/efaecium_PacBio_Assembly.contigs.fasta -m genome -l lactobacillales_odb10 --out_path /home/soen7850/Genome-Analysis-Projec
+t/Analyses/02_Geno
+
+
 Output files:  <br>
 usco.log <br>
 short_summary.specific.lactobacillales_odb10.canu_lactobacillalesbusco.json <br>
