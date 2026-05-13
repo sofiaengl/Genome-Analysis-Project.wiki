@@ -30,13 +30,13 @@ samtools index $output_Serum/${file}_sorted.bam
 done
 
 **Command explanations: <br>**
-- bwa index ->
-- bwa mem ->
-- -t 1 ->
-- samtools sort ->
-- -@ 1 ->
-- -o ->
-- samtools index ->
+- bwa index -> create index files for the reference genome
+- bwa mem -> aligns the paired-end RNA sequencing reads to the reference genome assembly
+- -t 1 -> number of threads
+- samtools sort -> convert the alignment output into a sorted BAM file ordered by genomic position
+- -@ 1 -> number of threads
+- -o -> specifies the output location
+- samtools index -> creates an index file (.bai) for the soreted BAM file
 
 **Output files: <br>**
 Serum: <br>
