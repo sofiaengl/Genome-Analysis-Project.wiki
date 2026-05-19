@@ -61,11 +61,9 @@ Zhang et al. published a paper in 2017 identifying which genes that allow Entero
 | 16 | Read counting | HTSeq | RNA-seq | .bam + .gff | .txt | ~ 2 - 7 h | Cound reads per gene |
 | 17 | Differential Expression (DE) | DESeq | RNA-seq | count table | results table | Variable  | Identify DE genes |
 
-#### Interpretation and Visualisation
+#### Interpretation and Visualization
 | Step  | Analysis | Software | Type | Input | Output | Running time | Description |
-| --- | --- | --- | --- | --- | --- | --- | --- |
 | 18 | Homology search | BLAST | DNA | sequences | alignments | < 1 min  | Compare genes |
-| 19 | Visualization | IGV | Genomics | .bam / .gff | visual | Variable  | Inspect mapping and genes |
 
 ## Timeplan
 #### Week. 15
