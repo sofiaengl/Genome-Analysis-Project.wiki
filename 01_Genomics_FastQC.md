@@ -30,7 +30,7 @@ E745-1.L500_SZAXPI015146-56_2_clean_fastqc.zip <br>
 #### Per Base Sequence Content: <br>
 <img width="800" height="600" alt="per_base_sequence_content" src="https://github.com/user-attachments/assets/971c4a99-46de-4a1f-b800-ce00ccd724f4" />
 
-- Base composition looks stable across most positions and show no major abnormalities.
+- Base composition looks stable across most positions.
 
 #### Per Sequence Quality: <br>
 <img width="800" height="600" alt="per_sequence_quality" src="https://github.com/user-attachments/assets/1b939164-5fcd-49b3-ac91-cf2b36d5120b" />
@@ -45,7 +45,7 @@ E745-1.L500_SZAXPI015146-56_2_clean_fastqc.zip <br>
 #### Sequence Duplication Levels: <br>
 <img width="800" height="600" alt="duplication_levels" src="https://github.com/user-attachments/assets/360a5386-c6f8-46ca-aa58-a8889c117139" />
 
-- Duplication levels are low and do therefore indicate no problematic PCR bias.
+- Duplication levels are low and therefore do not indicate any problematic PCR bias.
 
 #### Adapter Content: <br>
 <img width="800" height="600" alt="adapter_content" src="https://github.com/user-attachments/assets/b99cbef6-5c82-431c-8658-ddbe094e490a" />
@@ -64,7 +64,7 @@ E745-1.L500_SZAXPI015146-56_2_clean_fastqc.zip <br>
 #### Per Base Sequence Content: <br>
 <img width="800" height="600" alt="per_base_sequence_content" src="https://github.com/user-attachments/assets/0e30d229-ed18-4b0a-846f-a8e3cc1ba98e" />
 
-- Base composition looks stable across most positions and show no major abnormalities.
+- Base composition looks stable across most positions.
 
 #### Per Sequence Quality: <br>
 <img width="800" height="600" alt="per_sequence_quality" src="https://github.com/user-attachments/assets/cc1f2858-cde9-4d36-896d-1ed9dd12c127" />
@@ -79,7 +79,7 @@ E745-1.L500_SZAXPI015146-56_2_clean_fastqc.zip <br>
 #### Sequence Duplication Levels: <br>
 <img width="800" height="600" alt="duplication_levels" src="https://github.com/user-attachments/assets/ba632c7f-c6cc-44c2-81cc-b8c912056ff8" />
 
-- Duplication levels are low and do therefore indicate no problematic PCR bias.
+- Duplication levels are low and therefore do not indicate any problematic PCR bias.
 
 #### Adapter Content: <br>
 <img width="800" height="600" alt="adapter_content" src="https://github.com/user-attachments/assets/55032622-f4fb-4a81-8400-b7fca096bcdf" />
@@ -90,6 +90,6 @@ E745-1.L500_SZAXPI015146-56_2_clean_fastqc.zip <br>
 - No overrepresented sequences were reported.
 
 ## Discussion
-The raw Illumina reads were generally of high quality with a slightly larger quality decrease towards the 3´ end of the reverse reads compared to those of the forward read. No adapter contamination or overrepresented sequences were detected. Overall the sequencing data is considered of sufficent quality for downstream analyses. 
+The raw Illumina reads were generally of high quality with a slight quality decrease towards the 3´ end of the reverse reads compared to those of the forward read. No adapter contamination or overrepresented sequences were detected. Overall the sequencing data is considered of sufficent quality for downstream analyses. 
 
 The provided data was already trimmed prior to being given to us for this project but I decided to continue by trimming this data for learning purposes.
