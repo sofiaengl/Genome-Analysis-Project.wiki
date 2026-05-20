@@ -4,13 +4,12 @@ The aim of this step is to improve the quality of the raw Illumina sequencing re
 The software used was Trimmomatic/0.39-Java-17, run on UPPMAX (Pelle cluster). 
 
 ## Methods
-The input data is raw paired-end Illumina reads from *Enterococcus faecium* E745:
+The input data are raw paired-end Illumina reads from *Enterococcus faecium* E745:
 
 Forward Reads (Illumina_1): /proj/uppmax2026-1-61/Genome_Analysis/1_Zhang_2017/genomics_data/Illumina/E745-1.L500_SZAXPI015146-56_1_clean.fq.gz <br>
 Reverse Reads (Illumina_2): /proj/uppmax2026-1-61/Genome_Analysis/1_Zhang_2017/genomics_data/Illumina/E745-1.L500_SZAXPI015146-56_2_clean.fq.gz <br>
 
-Command used: <br>
-
+**Command used: <br>**
 trimmomatic PE -threads 2 -phred33 \
 $Illumina_1 $Illumina_2 \
 $output/E745-1.output_forward_paired.fastq.gz \
@@ -29,7 +28,7 @@ MINLEN:36 > $output/trimmomatic.log 2>&1
 - SLIDINGWINDOW:4:15 -> Cuts the read when the average quality within a 4-base window drops below 15
 - MINLEN:36 -> Discards reads shorter than 36 bp after trimming
 
-Output files: <br>
+**Output files: <br>**
 E745-1.output_forward_paired.fastq.gz <br>
 E745-1.output_reverse_paired.fastq.gz <br>
 E745-1.output_forward_unpaired.fastq.gz <br>
@@ -45,9 +44,9 @@ Dropped: 0 (0.00%)
 
 The majority of reads were retained after trimming, indicating that the raw sequencing data already had high overall quality.
 
-Quality control of raw and trimmed reads was evaluated using FastQC before and after trimming (see 01_Genomics_FastQC and 03_Genomics_FastQC_Trimmed on wiki).
-
 ## Discussion
-Trimming improves the reliability of downstream analyses by removing low-quality bases which can introduce errors in assembly, removing adapters which can interede with alignment and removing very short reads which are often non informative. Most paired reads were retained thus making the data suitable for downstream genome assembly.
+Trimming improves the reliability of downstream analyses by removing low-quality bases which can introduce errors in assembly, removing adapters which can create errors in alignment and removing very short reads which are often non informative. Most paired reads were retained thus making the data suitable for downstream genome assembly.
+
+Quality control of raw and trimmed reads was evaluated using FastQC before and after trimming (see 01_Genomics_FastQC and 03_Genomics_FastQC_Trimmed on wiki).
 
 The input data had been trimmed prior to this, making this step redundant but I chose to do it for learning purposes.
