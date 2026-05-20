@@ -4,16 +4,16 @@ The aim of this step is to evaluate the quality of the raw genomic sequencing re
 The software used was FastQC/0.12.1-Java-17 run on UPPMAX (Pelle cluster). 
 
 ## Methods
-Input data: raw paired-end Illumina sequencing reads from *Enterococcus faecium* E745: <br>
+The input data are raw paired-end Illumina sequencing reads from *Enterococcus faecium* E745: <br>
 
 Forward Reads (Illumina_1): /proj/uppmax2026-1-61/Genome_Analysis/1_Zhang_2017/genomics_data/Illumina/E745-1.L500_SZAXPI015146-56_1_clean.fq.gz <br>
 Reverse Reads (Illumina_2): /proj/uppmax2026-1-61/Genome_Analysis/1_Zhang_2017/genomics_data/Illumina/E745-1.L500_SZAXPI015146-56_2_clean.fq.gz <br>
 
-Command used: <br>
+**Command used: <br>**
 fastqc $Illumina_1 $Illumina_2 -o $output <br>
 - -o -> specifies output directory
 
-Output files: <br>
+**Output files: <br>**
 E745-1.L500_SZAXPI015146-56_1_clean_fastqc.html <br>
 E745-1.L500_SZAXPI015146-56_2_clean_fastqc.html <br>
 E745-1.L500_SZAXPI015146-56_1_clean_fastqc.zip <br>
