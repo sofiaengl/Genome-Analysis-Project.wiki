@@ -1,6 +1,51 @@
-The aim of this step is to evaluate the quality of the raw transcriptomic reads.
+## 12_FastQC_Transcriptomic
+The aim of this step is to evaluate the quality of the raw transcriptomic reads before further preprocessing and analyses.
 
 The software used was FastQC/0.12.1-Java-17 run on UPPMAX (Pelle cluster).
+
+## Methods
+The input data was the raw fastq.gz transcriptomic files for BH and Serum from *Enterococcus faecium* E745: <br>
+RNA_BH=/proj/uppmax2026-1-61/Genome_Analysis/1_Zhang_2017/transcriptomics_data/RNA-Seq_BH/raw/*fastq.gz <br>
+RNA_Serum=/proj/uppmax2026-1-61/Genome_Analysis/1_Zhang_2017/transcriptomics_data/RNA-Seq_Serum/raw/*fastq.gz
+
+**Command used: <br>**
+fastqc $RNA_BH -o $output_BH <br>
+fastqc $RNA_Serum -o $output_Serum
+
+- -o -> specifies output directory
+
+**Output files: <br>**
+For BH: <br>
+ERR1797972_1_fastqc.html <br>
+ERR1797972_1_fastqc.zip <br>
+ERR1797972_2_fastqc.html <br>
+ERR1797972_2_fastqc.zip <br>
+
+ERR1797973_1_fastqc.html <br>
+ERR1797973_1_fastqc.zip <br>
+ERR1797973_2_fastqc.html <br>
+ERR1797973_2_fastqc.zip <br>
+
+ERR1797974_1_fastqc.html <br>
+ERR1797974_1_fastqc.zip <br>
+ERR1797974_2_fastqc.html <br> 
+ERR1797974_2_fastqc.zip <br>
+
+For Serum: <br>
+ERR1797969_1_fastqc.html <br>
+ERR1797969_1_fastqc.zip <br>
+ERR1797969_2_fastqc.html <br>
+ERR1797969_2_fastqc.zip <br>
+
+ERR1797970_1_fastqc.html <br>
+ERR1797970_1_fastqc.zip <br>
+ERR1797970_2_fastqc.html <br>
+ERR1797970_2_fastqc.zip <br>
+ 
+ERR1797971_1_fastqc.html <br>
+ERR1797971_1_fastqc.zip <br>
+ERR1797971_2_fastqc.html <br> 
+ERR1797971_2_fastqc.zip <br>
 
 ## ERR1797972_1.fastq.gz <br>
 <img width="200" height="338" alt="image" src="https://github.com/user-attachments/assets/01b76e92-fa4d-4afb-8a1b-338885fd908a" />
@@ -317,4 +362,4 @@ Adapter Content: <br>
 - Red flagged
 
 ## Discussion
-All the BH or serum, the one with 69 have the same statistics with per tile sequence quality differing
+I will continue by trimming this data to remove eg. adapter content. See 13_Trimmomatic_Transcriptomic in wiki for the trimming process and 14_FastQC_Transcriptomic_Trimmed in wiki for the evaluation of the sequences after trimming.
