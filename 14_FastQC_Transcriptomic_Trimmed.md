@@ -1,10 +1,10 @@
 ## 14_FastQC_Transcriptomic_Trimmed
-The aim of this step is to evaluate the quality after trimming.
+The aim of this step is to evaluate the quality of the RNA-seq data after trimming. See 12_FastQC_Transcriptomic in wiki for the quality before trimming and 13_Transcriptomic_Trimmomatic in wiki for more about the trimming.
 
 The software used was FastQC/0.12.1-Java-17 run on UPPMAX (Pelle cluster).
 
 ## Method
-The input data is the trimmed reads for BH and Serum.
+The input data are trimmed BH and Serum reads from *Enterococcus faecium* E745 (see 13_Trimmomatic_Transcriptomic in wiki):
 
 **Commands used: <br>**
 fastqc $Trimmed_BH -o $output_BH <br>
@@ -12,7 +12,62 @@ fastqc $Trimmed_Serum -o $output_Serum
 
 - -o -> specifies output directory
 
-**Output files:**
+**Output files:** <br>
+For BH: <br>
+ERR1797972_forward_paired_fastqc.html <br>
+ERR1797972_forward_paired_fastqc.zip <br>
+ERR1797972_forward_unpaired_fastqc.html <br>
+ERR1797972_forward_unpaired_fastqc.zip <br>
+ERR1797972_reverse_paired_fastqc.html <br>
+ERR1797972_reverse_paired_fastqc.zip <br>
+ERR1797972_reverse_unpaired_fastqc.html <br>
+ERR1797972_reverse_unpaired_fastqc.zip <br>
+
+ERR1797973_forward_paired_fastqc.html <br>
+ERR1797973_forward_paired_fastqc.zip <br>
+ERR1797973_forward_unpaired_fastqc.html <br>
+ERR1797973_forward_unpaired_fastqc.zip <br>
+ERR1797973_reverse_paired_fastqc.html <br>
+ERR1797973_reverse_paired_fastqc.zip <br>
+ERR1797973_reverse_unpaired_fastqc.html <br>
+ERR1797973_reverse_unpaired_fastqc.zip <br>
+
+ERR1797974_forward_paired_fastqc.html <br>
+ERR1797974_forward_paired_fastqc.zip <br>
+ERR1797974_forward_unpaired_fastqc.html <br>
+ERR1797974_forward_unpaired_fastqc.zip <br>
+ERR1797974_reverse_paired_fastqc.html <br>
+ERR1797974_reverse_paired_fastqc.zip <br>
+ERR1797974_reverse_unpaired_fastqc.html <br>
+ERR1797974_reverse_unpaired_fastqc.zip <br>
+
+For Serum: <br>
+ERR1797969_forward_paired_fastqc.html <br>
+ERR1797969_forward_paired_fastqc.zip <br>
+ERR1797969_forward_unpaired_fastqc.html <br>
+ERR1797969_forward_unpaired_fastqc.zip <br>
+ERR1797969_reverse_paired_fastqc.html <br>
+ERR1797969_reverse_paired_fastqc.zip <br>
+ERR1797969_reverse_unpaired_fastqc.html <br>
+ERR1797969_reverse_unpaired_fastqc.zip <br>
+
+ERR1797970_forward_paired_fastqc.html <br>
+ERR1797970_forward_paired_fastqc.zip <br>
+ERR1797970_forward_unpaired_fastqc.html <br>
+ERR1797970_forward_unpaired_fastqc.zip <br>
+ERR1797970_reverse_paired_fastqc.html <br>
+ERR1797970_reverse_paired_fastqc.zip <br>
+ERR1797970_reverse_unpaired_fastqc.html <br>
+ERR1797970_reverse_unpaired_fastqc.zip <br>
+
+ERR1797971_forward_paired_fastqc.html <br>
+ERR1797971_forward_paired_fastqc.zip <br>
+ERR1797971_forward_unpaired_fastqc.html <br>
+ERR1797971_forward_unpaired_fastqc.zip <br>
+ERR1797971_reverse_paired_fastqc.html <br>
+ERR1797971_reverse_paired_fastqc.zip <br>
+ERR1797971_reverse_unpaired_fastqc.html <br>
+ERR1797971_reverse_unpaired_fastqc.zip <br>
 
 ## Results
 
@@ -91,4 +146,4 @@ Per Base Sequence Quality: <br>
 <img width="572" height="398" alt="image" src="https://github.com/user-attachments/assets/cf85d270-8008-4a28-9cd7-08b3c47d91bb" />
 
 ## Discussion
-...
+The quality of the trimmed reads were generally of higher quality than before. No adapter contamination was detected. The reads will then further be used for downstream analyses.
