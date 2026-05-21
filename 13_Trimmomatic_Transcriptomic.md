@@ -1,21 +1,23 @@
 ## 13_Trimmomatic_Transcriptomic
-The aim of this step is to improve the quality of the RNA-seq data
+The aim of this step is to improve the quality of the raw RNA-seq data by removing adapter sequences, low-quality bases and discarding reads that are very short. This step will ensure higher reliability for downstream analyses.
 
 The software used was Trimmomatic/0.39-Java-17 run on UPPMAX (Pelle cluster).
 
 ## Methods
-The input data is raw fastqz data from BH and Serum
+The input data was the raw fastq.gz transcriptomic files for BH and Serum from *Enterococcus faecium* E745:
+RNA_BH=/proj/uppmax2026-1-61/Genome_Analysis/1_Zhang_2017/transcriptomics_data/RNA-Seq_BH/raw/*fastq.gz <br>
+RNA_Serum=/proj/uppmax2026-1-61/Genome_Analysis/1_Zhang_2017/transcriptomics_data/RNA-Seq_Serum/raw/*fastq.gz
 
 **Command used - BH** <br>
 for file in ERR1797972 ERR1797973 ERR1797974
 do
 
 trimmomatic PE -threads 2 -phred33 \
-$RNA_BH/${file}_1.fastq.gz $RNA_BH/${file}_2.fastq.gz \
-$output_BH/${file}_forward_paired.fastq.gz \
-$output_BH/${file}_forward_unpaired.fastq.gz \
-$output_BH/${file}_reverse_paired.fastq.gz \
-$output_BH/${file}_reverse_unpaired.fastq.gz \
+RNA_BH/${file}_1.fastq.gz $RNA_BH/${file}_2.fastq.gz \
+output_BH/${file}_forward_paired.fastq.gz \
+output_BH/${file}_forward_unpaired.fastq.gz \
+output_BH/${file}_reverse_paired.fastq.gz \
+output_BH/${file}_reverse_unpaired.fastq.gz \
 ILLUMINACLIP:/sw/bioinfo/trimmomatic/0.39/snowy/adapters/TruSeq3-PE.fa:2:30:7 \
 LEADING:3 \
 TRAILING:3 \
@@ -30,11 +32,11 @@ for file in ERR1797969 ERR1797970 ERR1797971
 do
 
 trimmomatic PE -threads 2 -phred33 \
-$RNA_Serum/${file}_1.fastq.gz $RNA_Serum/${file}_2.fastq.gz \
-$output_Serum/${file}_forward_paired.fastq.gz \
-$output_Serum/${file}_forward_unpaired.fastq.gz \
-$output_Serum/${file}_reverse_paired.fastq.gz \
-$output_Serum/${file}_reverse_unpaired.fastq.gz \
+RNA_Serum/${file}_1.fastq.gz $RNA_Serum/${file}_2.fastq.gz \
+output_Serum/${file}_forward_paired.fastq.gz \
+output_Serum/${file}_forward_unpaired.fastq.gz \
+output_Serum/${file}_reverse_paired.fastq.gz \
+output_Serum/${file}_reverse_unpaired.fastq.gz \
 ILLUMINACLIP:/sw/bioinfo/trimmomatic/0.39/snowy/adapters/TruSeq3-PE.fa:2:30:7 \
 LEADING:3 \
 TRAILING:3 \
@@ -49,13 +51,44 @@ done
 - SLIDINGWINDOW:4:15 -> Cuts the read when the average quality within a 4-base window drops below 15
 - MINLEN:36 -> Discards reads shorter than 36 bp after trimming
 
-**Output files:**
-File ERR1797971 got the following output:
-<img width="356" height="479" alt="image" src="https://github.com/user-attachments/assets/7d52f369-bf2a-43ef-b15b-bd4b0d225e63" />
--> Which lead me to remove all the files created for ERR1797971 and rerun trimmomatic on only that file.
+**Output files:** <br>
+For BH: <br>
+ERR1797972_forward_paired.fastq.gz <br>
+ERR1797972_forward_unpaired.fastq.gz <br>
+ERR1797972_reverse_paired.fastq.gz <br>
+ERR1797972_reverse_unpaired.fastq.gz <br>
+ERR1797972_trimmomatic.log <br>
 
-All the other files got the following output in the trimmomatic log file:
-<img width="512" height="62" alt="image" src="https://github.com/user-attachments/assets/868d1f42-5385-485c-a230-75f10b02ea2f" />
+ERR1797973_forward_paired.fastq.gz <br> 
+ERR1797973_forward_unpaired.fastq.gz <br>
+ERR1797973_reverse_paired.fastq.gz <br>
+ERR1797973_reverse_unpaired.fastq.gz <br>
+ERR1797973_trimmomatic.log <br>
+
+ERR1797974_forward_paired.fastq.gz <br>
+ERR1797974_forward_unpaired.fastq.gz <br>
+ERR1797974_reverse_paired.fastq.gz <br>
+ERR1797974_reverse_unpaired.fastq.gz <br>
+ERR1797974_trimmomatic.log <br>
+
+For Serum: <br>
+ERR1797969_forward_paired.fastq.gz <br>
+ERR1797969_forward_unpaired.fastq.gz <br>
+ERR1797969_reverse_paired.fastq.gz <br>
+ERR1797969_reverse_unpaired.fastq.gz <br>
+ERR1797969_trimmomatic.log <br>
+
+ERR1797970_forward_paired.fastq.gz <br>
+ERR1797970_forward_unpaired.fastq.gz <br>
+ERR1797970_reverse_paired.fastq.gz <br>
+ERR1797970_reverse_unpaired.fastq.gz <br>
+ERR1797970_trimmomatic.log <br>
+
+ERR1797971_forward_paired.fastq.gz <br>
+ERR1797971_forward_unpaired.fastq.gz <br>
+ERR1797971_reverse_paired.fastq.gz <br>
+ERR1797971_reverse_unpaired.fastq.gz <br>
+ERR1797971_trimmomatic.log <br>
 
 ## Results
 **Serum:** <br>
@@ -103,4 +136,4 @@ ERR1797974
 - Dropped: 1080073 (4.65%)
 
 ## Discussion
-...
+Trimming improves the reliability of downstream analyses by removing low-quality bases which can introduce errors in assembly, removing adapters which can create errors in alignment and removing very short reads which are often non informative. Quality control of raw and trimmed reads was evaluated using FastQC before and after trimming (see 12_FastQC_Transcriptomic and 14_FastQC_Transcriptomic_Trimmed in wiki).
