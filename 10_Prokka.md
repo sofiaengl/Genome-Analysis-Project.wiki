@@ -1,5 +1,5 @@
 ## 10_Prokka
-The aim of this step is to identify genomic features such as genes, rRNA, tRNA and so on in the assembled Canu genome through structural annotation. Prokka is designed to make structural and functional annotations for prokaryotic genomes. It finds genomic features in the assembled genome and assigns possible functions to the potential genes and other genomic elements based on sequence similarity.
+The aim of this step is to identify genomic features such as genes, rRNA, tRNA and so on in the assembled Canu genome through structural annotation. Prokka is designed to do structural and functional annotations for prokaryotic genomes. It finds genomic features in the assembled genome and assigns possible functions to the potential genes and other genomic elements based on sequence similarity.
 
 The software used was prokka/1.14.5-gompi-2024a run on UPPMAX (Pelle cluster).
 
