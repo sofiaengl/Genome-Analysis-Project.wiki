@@ -41,6 +41,7 @@ unitigging (directory) <br>
 Canu assembler ran successfully and produced a long-read genome assembly. The main final output is the efaecium_PacBio_Assembly.contigs.fasta file which showed that 8 contigs were created during the assembly.
 
 ## Discussion
+Plus answers to Q7 and Q12 for Grade 4. <br>
 Canu successfully assembled the long-read data into contigs. Long-read assembly is usable as it can span over repetitive regions and structural coplexities that are difficult to resolve using only shoert-reads. Compared to assembly using short- and long-reads (see 04_SPAdes_Assembly in wiki) this long-reads assembly produced less contigs that are longer which results in a more continous genome reconstruction. 
 
 The efaecium_PacBio_Assembly.correctedReads.fasta.gz and efaecium_PacBio_Assembly.trimmedReads.fasta.gz files shows that Canu completed its own internal preprocessing pipeline before the assembly. The precence of the efaecium_PacBio_Assembly.unassembled.fasta file shows that Canu did not incorporate some reads into the final contigs, in this files there are 38 contigs. This could for example be repetitive sequences.
