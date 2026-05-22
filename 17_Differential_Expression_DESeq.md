@@ -2,7 +2,7 @@
 
 The aim of this step is to visualize and identify genes in *Enterococcus faecium* E475 that are differntially expressed when grown in human serum compared to rich medium, BH. This is to understand how the bacterium adapts its metabolism to a host-like enviroment.
 
-The software used was DeSeq2 run in R. 
+The software used was DeSeq2 run in R. Observe that the code first used was lost and have be regenerated using an AI model and is therefore not written by me.
 
 ## Methods
 The input files for this anslysis is created in the previous step during HTSeq (see 16_Read_Counting_HTSeq in wiki)
