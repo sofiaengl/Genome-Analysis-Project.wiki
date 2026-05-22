@@ -1,7 +1,6 @@
 ## Table of Contents  
 1. [Overview](#Overview)  
 1.1 [Aim of project](#Aim-of-project) <br />
-1.2 [Explanation of paper](#Explanation-of-paper) <br />
 2. [Analysis](#Analysis)  
 2.1 [Preprocessing - Quality Control and Trimming](#Preprocessing---Quality-Control-and-Trimming) <br />
 2.2 [Genome Assembly and Annotation](#Genome-Assembly-and-Annotation) <br />
@@ -26,9 +25,6 @@
 ## Overview 
 #### Aim of project
 The aim of this project is to reproduce and evaluate the findings of Zhang et al. (2017) by re-analyzing public sequencing data.
-
-#### Explanations of paper
-Zhang et al. published a paper in 2017 identifying which genes that allow Enterococcus faecium to grow in human serum...
 
 ## Analysis 
 #### Preprocessing - Quality Control and Trimming
