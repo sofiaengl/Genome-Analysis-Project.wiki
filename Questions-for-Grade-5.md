@@ -1,7 +1,7 @@
 ## Questions for Grade 5:
 ### Genome assembly with Nanopore and Illumina reads
 1. Which assembly is more suitable for downstream analyses? Why?
-- The hybrid SPAdes assembly uising both Illumina and Nanopore data is the worse alternative for downstream analyses as discussed before in this project, based on larger fragmentation and more contigs. Canu using long reads PacBio data produced a more continous assembly with half of the contigs produced using Illumina, Nanopore and SPAdes as well as a nearly complete chromosome sized contig. The long PacBio reads allowed for Canu to resolve repetitive regions and structural colpexitied better than the SPAdes assembly thus making the Canu assembly more suitable for downstream analyses.
+- The hybrid SPAdes assembly uising both Illumina and Nanopore data is the worse alternative in this project for downstream analyses as discussed previously during this project, based on larger fragmentation and more contigs. Canu using long reads PacBio data produced a more continous assembly with half of the contigs produced using Illumina, Nanopore and SPAdes as well as a nearly complete chromosome sized contig. The long PacBio reads allowed for Canu to resolve repetitive regions and structural colpexitied better than the SPAdes assembly thus making the Canu assembly more suitable for downstream analyses.
 
 2. What is the size of the largest contig of each assembly?
 - Largest contig size for SPAdes is 840 748 bp and 2 763 918 bp for Canu. The Canu assembly produces a nearly complete chromosome sized contig while the SPAdes assembly was more fragmented.
@@ -10,7 +10,7 @@
 - The Canu assembly appears more continous and structurally complete due to the long PacBio reads while the hybrid SPAdes assembly may provide higher base level accuracy from the short Illumina reads. For downstream analyses I chose to use the Canu assembly as I thought it was more suitable because it produced larger contigs and less fragmentation.
 
 4. Compare total assembly length to known/expected genome size. 
-- The Canu assembly total length was very close to the expected genome size reported in the paper for *Enterococcus faecium* E745 (2,77 Mb) for the chromosome plus additional 6 plasmids. This indicates that our Canu assembly captured most of the genome and have not shown signs of major missing regions. The SPAdes assembly was more fragmented with more contigs and smaller contig sizes.
+- The Canu assembly total length was very close to the expected genome size reported in the paper for *Enterococcus faecium* E745 (2,77 Mb). This indicates that our Canu assembly captured most of the genome and have not shown signs of major missing regions. The SPAdes assembly was more fragmented with more contigs and smaller contig sizes and was not able to map most of the chromosome in one continous contig like Canu was able to do. Both of the assemblies have a total length of > 3.1 Mb which correlates to other genomes found online that are including the chromosome and the plasmids. The reference genome used in this case has a size of just under 2.8 Mb for the chromosome but also comes from a different strain of *Enterococcus faecium*.
 
 ### Assembly evaluation extra methods (BUSCO and Mummerplot/ACT)
 5. Which BUSCO dataset did you use in your analysis and why?
