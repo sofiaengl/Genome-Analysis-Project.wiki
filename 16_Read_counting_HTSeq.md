@@ -91,9 +91,12 @@ Top 20 highest expressed diagnostics or genes: <br>
 |AIMJOMNI_00581 | 51526 |  61462  | 69327|
 
 ## Discussion
-Using the top 20 diagnostics found in BH and Serum the following tables were created from the Prokka_Canu.gff file (see 10_Prokka in wiki). These genes and their explanations below that were ggenerated in this step will be used for the differential expression analysis in the following step see (17_Differential_Expression_DESeq in wiki).
+Using the top 20 diagnostics found in BH and Serum the following tables were created from the Prokka_Canu.gff file (see 10_Prokka in wiki). These genes and their explanations below that were ggenerated in this step will be used for the differential expression analysis in the following step see (17_Differential_Expression_DESeq in wiki). I chose genes with more than 10 counts as an "expressed" gene. For BH that number is 2747, and for Serum 2729. Most genes are not expressed as we for BH have 11618591 total reads assigned to genes but only 2747 that are "expressed" in my threshold. For serum we have 8004878 total reads assigned to genes but only 2729 genes that are "expressed".
 
- __no_feature = Reads mapped somewhere in the genome but did not overlap any annotated CDS. <br>
+<img width="902" height="740" alt="Dist_gen_expression" src="https://github.com/user-attachments/assets/621f63c0-3628-4e6f-9bc0-5e518752a012" />
+<img width="902" height="740" alt="Gene_count_distri" src="https://github.com/user-attachments/assets/5356bed6-513a-4945-8a72-1c7f4447cb0c" />
+
+__no_feature = Reads mapped somewhere in the genome but did not overlap any annotated CDS. <br>
 __ambiguous = Reads overlap more than one gene. HTSeq cannot decide which gene gets the count. <br>
 __too_low_aQual = Reads failed minimum alignment quality threshold. <br>
 __not_aligned = Reads never mapped to genome. <br>
