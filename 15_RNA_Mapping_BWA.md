@@ -149,6 +149,7 @@ With mate mapped to a different chr (mapQ>=5): 3212 <br>
 Coverage depth across genome: 513.072 <br>
 
 ## Discussion
+Plus answers to Q19 - Q21 for Grade 4. <br>
 RNA mapping is neccessary for later analyses as the reads needs to be assigned to genomic regions for the next steps (see 16_Read_Counting_HTSeq).
 
 The percentage of reads that map back to the contigs are, for BH: 98.60%, 98.67%, 98.65% and for Serum: 98.27%, 98.38%, 98.31%. Approximatelu 98% of the reads mapped back to the contigs. These high mapping percentages indicating that the assembly and annotation represents the sequences organism as well as having a good quality assembly / genome. Properly paired reads were also high in all samples of about 96% which also supports a good assembly structure and quality. The portion of unmapped reads may come from sequencing errors, repetitive regions or genomic regions that were not fully captured during the assembly. The read coverage across the genome was generally high and relatively consistent between the samples, ranging from 488 to 574. The BH samples had a slightly higher coverage than the Serum samples. Regions with higher coverage may represent repetitive sequences or abundant regions while regions with lower coverage may represent eg. assembly gaps. No major diffrences were oberserved betrween the replicates within the same conditions. This consistenty suggests a good reliability of the genome for downstream analyses.
